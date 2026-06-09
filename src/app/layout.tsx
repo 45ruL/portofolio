@@ -1,14 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { profile } from "@/content/profile";
 
-const geistSans = Geist({
+const sfPro = localFont({
   variable: "--font-sans",
-  subsets: ["latin"],
   display: "swap",
+  src: [
+    { path: "../fonts/SFProDisplay-Regular.woff", weight: "400", style: "normal" },
+    { path: "../fonts/SFProDisplay-Medium.woff", weight: "500", style: "normal" },
+    { path: "../fonts/SFProDisplay-Bold.woff", weight: "600", style: "normal" },
+    { path: "../fonts/SFProDisplay-Bold.woff", weight: "700", style: "normal" },
+  ],
 });
 
 const geistMono = Geist_Mono({
@@ -74,7 +80,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${sfPro.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full">
         <ThemeProvider

@@ -37,7 +37,7 @@ export function Hero() {
         >
           <motion.span
             variants={item}
-            className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-card/50 px-3 py-1.5 text-xs text-muted-foreground"
+            className="glass-pill inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs text-muted-foreground"
           >
             <span className="relative flex size-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/70" />
@@ -88,7 +88,7 @@ export function Hero() {
             {profile.specializations.map((spec) => (
               <span
                 key={spec}
-                className="inline-flex items-center gap-1.5 rounded-full border border-border/60 bg-card/40 px-3 py-1 text-xs text-muted-foreground"
+                className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs text-muted-foreground"
               >
                 <Sparkles className="size-3 text-brand" />
                 {spec}
@@ -112,7 +112,7 @@ export function Hero() {
           {profile.stats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-xl border border-border/50 bg-card/40 px-4 py-3 backdrop-blur-sm"
+              className="glass-card card-hover rounded-2xl px-4 py-3"
             >
               <div className="text-2xl font-semibold tracking-tight text-foreground">
                 <AnimatedCounter value={stat.value} suffix={stat.suffix} />

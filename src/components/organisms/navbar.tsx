@@ -29,8 +29,8 @@ export function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
         className={cn(
-          "flex w-full max-w-5xl items-center justify-between rounded-2xl border border-transparent px-4 py-2.5 transition-all duration-300",
-          scrolled && "glass border-border/60 shadow-lg shadow-black/20",
+          "glass flex w-full max-w-5xl items-center justify-between rounded-2xl px-4 py-2.5 transition-all duration-300",
+          scrolled && "shadow-xl shadow-black/30",
         )}
       >
         <a
@@ -59,7 +59,7 @@ export function Navbar() {
                 {isActive && (
                   <motion.span
                     layoutId="nav-active"
-                    className="absolute inset-0 -z-10 rounded-lg bg-muted"
+                    className="glass-pill absolute inset-0 -z-10 rounded-lg"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -96,7 +96,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="absolute inset-x-4 top-20 z-40 rounded-2xl border border-border/60 glass p-3 md:hidden"
+            className="glass absolute inset-x-4 top-20 z-40 rounded-2xl p-3 md:hidden"
           >
             <div className="flex flex-col">
               {navItems.map((item) => (

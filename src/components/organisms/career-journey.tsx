@@ -29,7 +29,7 @@ export function CareerJourney() {
               whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: index * 0.12 }}
-              className="card-hover relative w-full max-w-xs rounded-2xl border border-border/60 bg-card/50 p-5 text-center lg:w-56"
+              className="glass-card card-hover relative w-full max-w-xs rounded-2xl p-5 text-center lg:w-56"
             >
               <span className="mx-auto grid size-11 place-items-center rounded-xl border border-border/70 bg-brand-muted text-brand">
                 <stage.icon className="size-5" />

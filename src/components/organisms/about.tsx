@@ -47,7 +47,7 @@ export function About() {
           {highlights.map((h) => (
             <div
               key={h.title}
-              className="card-hover flex items-start gap-4 rounded-xl border border-border/60 bg-card/50 p-5"
+              className="glass-card card-hover flex items-start gap-4 rounded-2xl p-5"
             >
               <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border/70 bg-brand-muted text-brand">
                 <h.icon className="size-5" />

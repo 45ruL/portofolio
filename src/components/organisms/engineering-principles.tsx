@@ -20,10 +20,10 @@ export function EngineeringPrinciples() {
           <motion.div
             key={principle.title}
             variants={staggerItem}
-            className="card-hover group relative overflow-hidden rounded-2xl border border-border/60 bg-card/50 p-6"
+            className="glass-card card-hover group relative overflow-hidden rounded-2xl p-6"
           >
             <div className="absolute -top-12 -right-12 size-32 rounded-full bg-brand/10 opacity-0 blur-2xl transition-opacity duration-300 group-hover:opacity-100" />
-            <span className="grid size-11 place-items-center rounded-xl border border-border/70 bg-background/60 text-brand">
+            <span className="glass-pill grid size-11 place-items-center rounded-xl text-brand">
               <principle.icon className="size-5" />
             </span>
             <h3 className="mt-5 text-base font-semibold text-foreground">

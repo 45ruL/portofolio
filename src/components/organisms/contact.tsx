@@ -23,11 +23,11 @@ export function Contact() {
 
   return (
     <Section id="contact" className="pb-12">
-      <Reveal className="relative overflow-hidden rounded-3xl border border-border/60 bg-card/50 p-8 sm:p-12">
+      <Reveal className="glass-card relative overflow-hidden rounded-3xl p-8 sm:p-12">
         <div className="pointer-events-none absolute -top-24 left-1/2 size-72 -translate-x-1/2 rounded-full bg-brand/20 blur-[100px]" />
 
         <div className="relative flex flex-col items-center text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/50 px-3 py-1 text-xs tracking-wide text-muted-foreground uppercase">
+          <span className="glass-pill inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs tracking-wide text-muted-foreground uppercase">
             <span className="size-1.5 rounded-full bg-brand" />
             Contact
           </span>
@@ -74,7 +74,7 @@ export function Contact() {
                 target={link.href.startsWith("http") ? "_blank" : undefined}
                 rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
                 whileHover={{ y: -3 }}
-                className="card-hover group flex items-center gap-3 rounded-xl border border-border/60 bg-background/50 p-4 text-left"
+                className="glass-card card-hover group flex items-center gap-3 rounded-2xl p-4 text-left"
               >
                 <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border/70 bg-card text-brand">
                   <link.icon className="size-5" />

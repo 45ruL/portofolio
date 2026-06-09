@@ -20,7 +20,7 @@ export function TechStack() {
           <motion.div
             key={group.title}
             variants={staggerItem}
-            className="card-hover flex flex-col rounded-2xl border border-border/60 bg-card/50 p-6"
+            className="glass-card card-hover flex flex-col rounded-2xl p-6"
           >
             <div className="flex items-center gap-3">
               <span className="grid size-10 place-items-center rounded-lg border border-border/70 bg-brand-muted text-brand">
@@ -40,7 +40,7 @@ export function TechStack() {
               {group.items.map((item) => (
                 <span
                   key={item}
-                  className="rounded-lg border border-border/60 bg-background/50 px-3 py-1.5 text-sm text-foreground/90 transition-colors hover:border-brand/50 hover:text-foreground"
+                  className="glass-pill rounded-lg px-3 py-1.5 text-sm text-foreground/90 transition-colors hover:border-brand/50 hover:text-foreground"
                 >
                   {item}
                 </span>

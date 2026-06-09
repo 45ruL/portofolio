@@ -68,7 +68,7 @@ export function CodeWindow() {
       <motion.div
         animate={reduce ? undefined : { y: [0, -10, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="card-hover relative overflow-hidden rounded-2xl border border-border/70 bg-card/70 shadow-2xl shadow-black/40 backdrop-blur"
+        className="glass-card relative overflow-hidden rounded-2xl shadow-2xl shadow-black/40"
       >
         <div className="flex items-center gap-2 border-b border-border/60 bg-background/40 px-4 py-3">
           <span className="size-3 rounded-full bg-red-400/80" />

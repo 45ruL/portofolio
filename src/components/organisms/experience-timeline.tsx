@@ -31,11 +31,11 @@ export function ExperienceTimeline() {
               transition={{ duration: 0.55, ease: [0.21, 0.47, 0.32, 0.98] }}
               className="relative"
             >
-              <span className="absolute top-1 -left-8 grid size-6 place-items-center rounded-full border border-border bg-card sm:-left-10 sm:size-7">
+              <span className="glass-pill absolute top-1 -left-8 grid size-6 place-items-center rounded-full sm:-left-10 sm:size-7">
                 <span className="size-2 rounded-full bg-brand" />
               </span>
 
-              <div className="card-hover rounded-2xl border border-border/60 bg-card/50 p-5 sm:p-6">
+              <div className="glass-card card-hover rounded-2xl p-5 sm:p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2.5">
                     <span className="grid size-9 place-items-center rounded-lg border border-border/70 bg-background/60 text-brand">

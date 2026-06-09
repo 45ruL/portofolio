@@ -26,7 +26,7 @@ export function ProjectCard({
   return (
     <article
       className={cn(
-        "card-hover group relative flex flex-col overflow-hidden rounded-2xl border border-border/60 bg-card/50",
+        "glass-card card-hover group relative flex flex-col overflow-hidden rounded-2xl",
         className,
       )}
     >
@@ -39,7 +39,7 @@ export function ProjectCard({
 
       <div className="relative flex flex-1 flex-col p-6">
         <div className="flex items-center justify-between gap-3">
-          <span className="inline-flex items-center rounded-full border border-border/70 bg-background/60 px-2.5 py-1 text-xs text-muted-foreground">
+          <span className="glass-pill inline-flex items-center rounded-full px-2.5 py-1 text-xs text-muted-foreground">
             {project.category}
           </span>
           <span className="font-mono text-xs text-muted-foreground">
@@ -74,7 +74,7 @@ export function ProjectCard({
               <div className="mt-5 flex flex-col gap-4 border-t border-border/60 pt-5">
                 {detailBlocks(project).map((block) => (
                   <div key={block.label} className="flex gap-3">
-                    <span className="grid size-8 shrink-0 place-items-center rounded-lg border border-border/70 bg-background/60 text-brand">
+                    <span className="glass-pill grid size-8 shrink-0 place-items-center rounded-lg text-brand">
                       <block.icon className="size-4" />
                     </span>
                     <div>
